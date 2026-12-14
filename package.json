@@ -1,6 +1,6 @@
 {
   "name": "@aiwayds/dsh-jev-core",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Shared TypeSafe Jev decision-model client for the dsh ecosystem: strict response validation, keychain-first key resolution, typed fail-open errors. Jev-optional by design.",
   "keywords": [
     "typesafe",
@@ -25,7 +25,7 @@
   ],
   "license": "MIT",
   "engines": {
-    "node": ">=22"
+    "node": "^24.22.3 || >=26.13.1"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
