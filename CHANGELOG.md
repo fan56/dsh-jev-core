@@ -4,6 +4,7 @@ All notable changes to this project are documented in this file.
 
 ## Unreleased
 
+- Switch license from MIT to Apache 2.0-NC (source-available, No Claude exclusion; see LICENSE).
 - 0.2.2-rc.2 wave: zero-change repo (no host seam, no `@deepseek-ai/*` pins, no CI closure-tower block — ci.yml is deliberately lean for this pure zero-dependency lib) — verified green as-is: typecheck clean, 50/0 tests. Housekeeping: `package-lock.json` still recorded the pre-bump version `0.1.0` in its two header fields; regenerated against registry.npmjs.org so the lock matches the 0.2.0 manifest (all resolved URLs stay on registry.npmjs.org, no mirror leakage).
 
 ## 0.2.0 - 2026-11-06
