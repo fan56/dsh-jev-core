@@ -21,9 +21,10 @@
   },
   "files": [
     "lib",
-    "README.en.md"
+    "README.en.md",
+    "LICENSE"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": "^24.22.3 || >=26.13.1"
   },
